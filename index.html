@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+     @font-face {
+      font-family: 'Figtree';
+      src: url('./fonts/static/Figtree-VariableFont_wght.ttf') format('truetype');
+      font-weight: 800;
+    }
+
+    @font-face {
+      font-family: 'Figtree';
+      src: url('./fonts/static/Figtree-Italic-VariableFont_wght.ttf') format('truetype');
+      font-weight: 500;
+    }
+body{
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  
+}
+
+
+main{
+  background-color: white;
+  height: 550px;
+  width: 370px;
+  position: relative;
+  top: 150px;
+  border-radius: 7%;
+  box-shadow:6px 6px 0px 2px #000 ;
+  justify-content: center;
+
+}
+
+.container img{
+  position: relative;
+  top: 20px;
+  left: 18px;
+  border-radius: 6%;
+  
+}
+
+.container h1{
+  font-size: 14px;
+  position: relative;
+  top: 15px;
+  left: 15px;
+  background-color:hsl(47, 88%, 63%) ;
+  display: inline-block;
+  padding: 8px;
+  font-family: 'Figtree';
+  border-radius: 10%;
+  font-weight: 800;
+}
+
+.container p{
+  font-family: 'Figtree';
+  display: flex;
+  position: relative;
+  left: 16px;
+  font-weight:500 ;
+}
+
+h2{
+  position: relative;
+  left: 17px;
+  font-family: 'Figtree';
+  font-weight: 800;
+}
+
+.paragraph p{
+  font-family: 'Figtree';
+  font-weight: 400;
+  position: relative;
+  left: 17px;
+  color: hsl(0, 0%, 42%);
+  line-height: 1.6;
+}
+
+.profile{
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+
+.profile img{
+  position: relative;
+  left: 17px;
+  bottom: 10px;
+  padding-bottom: 20px;
+}
+h3{
+  font-family: 'Figtree';
+  font-weight: 800;
+  line-height: 5;
+  padding-bottom: 25px;
+  
+}
+
+  </style>
+</head>
+<body>
+  <main>
+    <div class="container">
+      <img src="assets/images/illustration-article.svg">
+      <h1>Learning</h1>
+      <p>Published 21 Dec 2023</p>
+    </div>
+
+    <div class="paragraph">
+      <h2>HTML & CSS foundations</h2>
+      <p>These languages are the backbone of every website, defining structure, contents and presentation.</p>
+    </div>
+
+    <div class="profile">
+      <img src="assets/images/image-avatar.webp">
+      <h3>Greg Hooper</h3>
+    </div>
+
+
+  </main>
+
+  
+  
+  
+</body>
+</html>
